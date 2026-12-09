@@ -49,25 +49,25 @@ security reader role can view security-related configurations
 <img width="1179" height="819" alt="Full Screen #752" src="https://github.com/user-attachments/assets/b81e0c6b-85c5-47bd-9fed-f596afb94e96" />
 
 
-**Azure Windows Server**
+**2. Azure Windows Server**
 
 Deployed and configured a Windows Server virtual machine (Windowslabserver) in Microsoft Azure to support Microsoft Defender for Endpoint onboarding, security event monitoring, attack simulation, and incident investigation.
 
 <img width="1160" height="811" alt="Full Screen #751" src="https://github.com/user-attachments/assets/519449c9-1474-434f-9f5a-ca681cc89cfc" />
 
 
-**Kql Analysis**
+**3. Kql Analysis**
 
 In Azure ran kql to verify any unusual user activity. Establishing when the activity started and how it developed. Look for administrative operations that could indicate unexpected changes in Azure environment. I did not find any unusal activity but discoverd different patters such as successful login from an similair location. Authentication attempts during same time frame.
 mgsrc<img width="1150" height="800" alt="Full Screen #769" src="https://github.com/user-attachments/assets/1122d4bc-a2dd-4d29-9827-d2b3dffc98d0" />
 
 
-**Microsoft Defender for Endpoint**
+**4. Microsoft Defender for Endpoint**
 
 Verified that Microsoft Defender for Endpoint was operational on the Windows Server virtual machine, Windowslabserver. This verification confirmed that the Windows Server was onboarded and ready to participate in the lab's endpoint security monitoring and SOC investigation activities.
 <img width="1182" height="809" alt="Full Screen #770" src="https://github.com/user-attachments/assets/3954660d-6f73-4454-94e3-df1f4679bf13" />
 
-**Microsoft Defender Live Response**
+**5. Microsoft Defender Live Response**
 
 Accessed the Windows Server endpoint through Microsoft Defender for Endpoint. Established a remote Live Response session with Windowslabserver and and gained hands-on experience with Defender's remote endpoint investigation capabilities.
 
